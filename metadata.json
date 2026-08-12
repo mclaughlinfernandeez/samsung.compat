@@ -1,0 +1,6 @@
+{
+  "name": "SysPerm Shizuku Manager",
+  "description": "Securely manage Android system framework permissions, XML whitelists, and privileged operations using Shizuku ADB without risky full system flashes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
